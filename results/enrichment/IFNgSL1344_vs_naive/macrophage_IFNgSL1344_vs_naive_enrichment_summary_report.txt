@@ -1,0 +1,11 @@
+Enrichment summary for contrast: IFNgSL1344_vs_naive
+
+GO ORA up file:   macrophage_IFNgSL1344_vs_naive_GO_BP_up_results.tsv
+GO ORA down file: macrophage_IFNgSL1344_vs_naive_GO_BP_down_results.tsv
+GO GSEA file:     macrophage_IFNgSL1344_vs_naive_GO_BP_gsea_results.tsv
+KEGG ORA up file:   macrophage_IFNgSL1344_vs_naive_KEGG_up_results.tsv
+KEGG ORA down file: macrophage_IFNgSL1344_vs_naive_KEGG_down_results.tsv
+KEGG GSEA file:     macrophage_IFNgSL1344_vs_naive_KEGG_gsea_results.tsv
+
+Top 10 terms for each available analysis have been saved to:
+macrophage_IFNgSL1344_vs_naive_enrichment_summary_top10.xlsx
